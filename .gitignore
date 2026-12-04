@@ -1,0 +1,9 @@
+.DS_Store
+ini-backup.scm
+report.txt
+testreport.txt
+Test*.scm
+runtests3
+s48.scm
+test.scm
+undefine.scm
